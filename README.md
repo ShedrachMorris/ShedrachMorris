@@ -10,7 +10,9 @@ I build backend systems with NestJS, Node.js, Prisma and PostgreSQL, and fronten
 
 🚀 What I've been working on
 LuxHome (ArchSaint Nexus): built the booking system backend for a house rental platform, plus Stripe payment processing and the frontend authentication flow.
+
 Investment portal (Princeps Credit Systems): designed and documented RESTful APIs with Swagger and built the database schemas with Prisma ORM.
+
 📂 Projects
 🌐 VirtualR: React.js and Tailwind CSS landing page, improved through A/B testing.
 🩺 Healthmate: full-stack healthcare platform built with Django, Next.js and PostgreSQL.
@@ -19,10 +21,15 @@ Investment portal (Princeps Credit Systems): designed and documented RESTful API
 <p> <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nextjs,nestjs,nodejs,django,tailwind,prisma,postgres,mongodb,aws,gcp,docker,git,github,githubactions,postman" alt="Tech stack icons"/> </p>
 
 Languages: JavaScript, TypeScript, Python, SQL
+
 Frontend: React.js, Next.js, React Native, Tailwind CSS, Zustand, Axios
+
 Backend: Node.js, NestJS, Django, Prisma, REST APIs, Webhooks, Stripe
+
 Databases: PostgreSQL, MongoDB
+
 Cloud and DevOps: AWS, Google Cloud, Docker, GitHub Actions
+
 Tools: Git, GitHub, Swagger, Postman, n8n
 
 📫 Get in touch
