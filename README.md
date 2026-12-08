@@ -39,7 +39,11 @@ Cloud and DevOps: AWS, Google Cloud, Docker, GitHub Actions
 Tools: Git, GitHub, Swagger, Postman, n8n
 
 📫 Get in touch
+
 LinkedIn: shedrach-morris-uzoigwe
+
 Portfolio: shedrach.vercel.app
+
 Email: shedrachuzo4190@gmail.com
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1A4D,100:3B2A8C&height=80&section=footer" width="100%" alt=""/>
