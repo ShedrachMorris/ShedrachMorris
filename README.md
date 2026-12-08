@@ -9,15 +9,21 @@ Full-Stack Software Engineer | Lagos, Nigeria 📍
 I build backend systems with NestJS, Node.js, Prisma and PostgreSQL, and frontends with React.js and Next.js. I care about clean, well-documented systems that teams can maintain and scale.
 
 🚀 What I've been working on
+
 LuxHome (ArchSaint Nexus): built the booking system backend for a house rental platform, plus Stripe payment processing and the frontend authentication flow.
 
 Investment portal (Princeps Credit Systems): designed and documented RESTful APIs with Swagger and built the database schemas with Prisma ORM.
 
 📂 Projects
+
 🌐 VirtualR: React.js and Tailwind CSS landing page, improved through A/B testing.
+
 🩺 Healthmate: full-stack healthcare platform built with Django, Next.js and PostgreSQL.
+
 🛎️ Concierge: lifestyle concierge platform built with NestJS, React and Prisma.
+
 🛠️ Tech stack
+
 <p> <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nextjs,nestjs,nodejs,django,tailwind,prisma,postgres,mongodb,aws,gcp,docker,git,github,githubactions,postman" alt="Tech stack icons"/> </p>
 
 Languages: JavaScript, TypeScript, Python, SQL
